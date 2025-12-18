@@ -1,5 +1,6 @@
 
 import React from 'react';
+import logo from '../logo.png';
 
 interface NavbarProps {
   activePage: 'home' | 'pricing';
@@ -41,8 +42,8 @@ const Navbar: React.FC<NavbarProps> = ({ activePage, onPageChange }) => {
           onClick={() => { onPageChange('home'); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
         >
           <div className="w-10 h-10 md:w-14 md:h-14 overflow-hidden rounded-[1rem] bg-black border-[3px] border-white/20 group-hover:rotate-6 transition-transform duration-500 shadow-[0_0_30px_rgba(255,255,255,0.05)] flex items-center justify-center relative">
-            <img 
-              src="logo.png" 
+            <img
+              src={logo}
               alt="H" 
               className="w-full h-full object-cover relative z-10"
             />

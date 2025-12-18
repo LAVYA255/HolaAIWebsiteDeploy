@@ -1,6 +1,7 @@
 
 import React from 'react';
 import { Twitter, Instagram, Linkedin } from 'lucide-react';
+import logo from '../logo.png';
 
 const Footer: React.FC = () => {
   return (
@@ -10,9 +11,9 @@ const Footer: React.FC = () => {
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center gap-4 mb-8">
               <div className="w-14 h-14 overflow-hidden rounded-[1rem] bg-black border-[3px] border-white/20 flex items-center justify-center relative">
-                <img 
-                  src="logo.png" 
-                  alt="H" 
+                <img
+                  src={logo}
+                  alt="H"
                   className="w-full h-full object-cover relative z-10"
                 />
               </div>
