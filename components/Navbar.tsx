@@ -42,7 +42,7 @@ const Navbar: React.FC<NavbarProps> = ({ activePage, onPageChange }) => {
         >
           <div className="w-10 h-10 md:w-14 md:h-14 overflow-hidden rounded-[1rem] bg-black border-[3px] border-white/20 group-hover:rotate-6 transition-transform duration-500 shadow-[0_0_30px_rgba(255,255,255,0.05)] flex items-center justify-center relative">
             <img 
-              src="logo-128x128.png" 
+              src="logo.png" 
               alt="H" 
               className="w-full h-full object-cover relative z-10"
             />

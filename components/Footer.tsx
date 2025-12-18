@@ -11,7 +11,7 @@ const Footer: React.FC = () => {
             <div className="flex items-center gap-4 mb-8">
               <div className="w-14 h-14 overflow-hidden rounded-[1rem] bg-black border-[3px] border-white/20 flex items-center justify-center relative">
                 <img 
-                  src="logo-128x128.png" 
+                  src="logo.png" 
                   alt="H" 
                   className="w-full h-full object-cover relative z-10"
                 />
